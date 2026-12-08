@@ -20,6 +20,13 @@ The system consists of five main stages:
 5. Communication: Transmits concentration readings through serial communication for external monitoring.
 
 ## Repository Structure
+| File | Description |
+| ---  | ----------- |
+| Sensor/sketch.ino | Main application responsible for sensor initialization, measurement acquisition and serial communication. |
+| Sensor/chlorpyrifos_sensor.h | Header file containing sensor function declarations and interface definitions. |
+| Sensor/chlorpyrifos_sensor.cpp | Implementation of sensor processing and concentration estimation functions. |
+| Sensor/diagram.json | Wokwi circuit diagram. |
+Documentation/ | System design documentation and test documentation. |
 
 ## Technologies Used
 * Wokwi simulation environment
